@@ -9,7 +9,7 @@ This repository contains the initial stage of a student project to build a clone
 This is a fork of the original [AirBnB_clone](https://github.com/justinmajetich/AirBnB_clone)
 project, extended for the **AirBnB clone - MySQL** stage. The original authors
 are preserved in [AUTHORS](AUTHORS); this fork is maintained by
-**Wilson Nshizirungu** (`w.nshizirun@alustudent.com`).
+**Kanamugire Singizwa Elvis Tanguy** (`e.singizwa@alustudent.com`).
 
 ### What changed in v2
 
